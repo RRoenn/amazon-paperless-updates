@@ -3,9 +3,9 @@
     "{ab30fe5b-1e4d-43bd-892e-30b1aa76ac72}": {
       "updates": [
         {
-          "version": "0.10.13",
-          "update_link": "https://rroenn.github.io/amazon-paperless-updates/Amazon-Belege-fuer-Paperless-0.10.13.xpi",
-          "update_hash": "sha256:04f3db8fe7177e35f11f1068fa76245ad97ec4340e9626d7311df53078912f33"
+          "version": "0.10.14",
+          "update_link": "https://rroenn.github.io/amazon-paperless-updates/Amazon-Belege-fuer-Paperless-0.10.14.xpi",
+          "update_hash": "sha256:1fa49dbf2f0a98d131fd711484186e6073ddff1e185f4dc1cb754bf0499ec838"
         }
       ]
     }
